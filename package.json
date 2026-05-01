@@ -1,0 +1,1 @@
+{"name":"shooter-game","version":"1.0.0","description":"Онлайн браузерный шутер на JavaScript","main":"index.html","scripts":{"start":"python -m http.server 8000","dev":"http-server"},"keywords":["game","shooter","canvas","javascript","cyberpunk"],"author":"KlancyserKlancyser","license":"MIT","repository":{"type":"git","url":"https://github.com/KlancyserKlancyser/shooter-game"}}
